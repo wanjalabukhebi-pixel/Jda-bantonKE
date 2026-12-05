@@ -1,1 +1,939 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#168B58">
+
+<title>JDA BANTON KE | Agricultural Engineer</title>
+
+<meta name="description" content="JDA BANTON KE - Innovative Agricultural Engineer specializing in agricultural technology, machinery, drone technology and smart farming.">
+
+<style>
+:root {
+ --green:#168B58;
+ --lime:#A8D94E;
+ --yellow:#FFD447;
+ --orange:#FF914D;
+ --blue:#3198DC;
+ --purple:#9272D8;
+ --pink:#F17CA8;
+ --teal:#39C6B0;
+ --cream:#FFF9E9;
+ --white:#FFFFFF;
+ --light:#E9F8EF;
+ --sky:#E5F4FF;
+ --gold:#E5AD25;
+ --red:#F27667;
+}
+
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html {
+ scroll-behavior:smooth;
+}
+
+body {
+ font-family:Arial, Helvetica, sans-serif;
+ background:var(--cream);
+ color:#276B4D;
+ line-height:1.7;
+ overflow-x:hidden;
+}
+
+img {
+ max-width:100%;
+ display:block;
+}
+
+a {
+ text-decoration:none;
+}
+
+.container {
+ width:min(1150px, 92%);
+ margin:auto;
+}
+
+header {
+ background:linear-gradient(100deg,#168B58,#39C6B0,#3198DC);
+ padding:16px 0;
+ position:sticky;
+ top:0;
+ z-index:1000;
+ box-shadow:0 4px 15px rgba(22,139,88,.15);
+}
+
+.nav {
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:15px;
+ flex-wrap:wrap;
+}
+
+.logo {
+ font-size:23px;
+ font-weight:900;
+ color:white;
+ letter-spacing:1px;
+}
+
+.nav-links {
+ display:flex;
+ gap:19px;
+ flex-wrap:wrap;
+}
+
+.nav-links a {
+ color:white;
+ font-size:14px;
+ font-weight:bold;
+ transition:.3s;
+}
+
+.nav-links a:hover {
+ color:var(--yellow);
+}
+
+.hero {
+ background:linear-gradient(125deg,#DFF8D9,#C9F1E6,#DCEEFF,#FFF0C2);
+ padding:90px 0;
+ position:relative;
+ overflow:hidden;
+}
+
+.hero-content {
+ display:grid;
+ grid-template-columns:1.2fr .8fr;
+ align-items:center;
+ gap:45px;
+}
+
+.tag {
+ display:inline-block;
+ background:var(--yellow);
+ color:#825C14;
+ padding:8px 17px;
+ border-radius:30px;
+ font-size:13px;
+ font-weight:bold;
+ margin-bottom:20px;
+}
+
+.hero h1 {
+ font-size:clamp(35px,6vw,65px);
+ line-height:1.12;
+ color:#168B58;
+ overflow-wrap:anywhere;
+ margin-bottom:18px;
+}
+
+.hero h1 span {
+ color:#3198DC;
+}
+
+.hero p {
+ font-size:17px;
+ max-width:620px;
+ color:#39775B;
+ margin-bottom:27px;
+}
+
+.btn {
+ display:inline-block;
+ background:linear-gradient(90deg,#168B58,#39C6B0);
+ color:white;
+ padding:13px 24px;
+ border-radius:30px;
+ font-weight:bold;
+ margin:5px;
+ transition:.3s;
+}
+
+.btn:hover {
+ transform:translateY(-4px);
+ background:linear-gradient(90deg,#3198DC,#9272D8);
+}
+
+.btn-alt {
+ background:linear-gradient(90deg,#FF914D,#FFD447);
+ color:#80531A;
+}
+
+.hero-card {
+ background:linear-gradient(145deg,#39C6B0,#3198DC,#9272D8);
+ padding:35px;
+ border-radius:35px;
+ color:white;
+ text-align:center;
+ box-shadow:0 15px 35px rgba(49,152,220,.18);
+}
+
+.hero-card .symbol {
+ font-size:100px;
+ margin-bottom:10px;
+}
+
+.hero-card h2 {
+ font-size:25px;
+}
+
+.hero-card p {
+ color:white;
+ margin:8px auto;
+}
+
+.section {
+ padding:75px 0;
+}
+
+.section-title {
+ text-align:center;
+ margin-bottom:42px;
+}
+
+.section-title h2 {
+ font-size:clamp(27px,4vw,40px);
+ color:#168B58;
+ margin-bottom:10px;
+}
+
+.section-title p {
+ color:#648D77;
+ max-width:650px;
+ margin:auto;
+}
+
+.about {
+ background:var(--white);
+}
+
+.about-grid {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:35px;
+ align-items:center;
+}
+
+.about-box {
+ background:linear-gradient(140deg,#DFF8D9,#D9F3FF,#FCE5F0);
+ padding:32px;
+ border-radius:25px;
+}
+
+.about-box h3 {
+ color:#3198DC;
+ margin-bottom:15px;
+ font-size:25px;
+}
+
+.about-box p {
+ color:#39775B;
+}
+
+.stats {
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+}
+
+.stat {
+ padding:25px 15px;
+ border-radius:20px;
+ text-align:center;
+}
+
+.stat:nth-child(1) {
+ background:#DFF8D9;
+}
+.stat:nth-child(2) {
+ background:#FFF0C2;
+}
+.stat:nth-child(3) {
+ background:#DCEEFF;
+}
+.stat:nth-child(4) {
+ background:#FCE5F0;
+}
+
+.stat h3 {
+ font-size:30px;
+ color:#168B58;
+}
+
+.stat p {
+ font-size:14px;
+ color:#648D77;
+}
+
+.expertise {
+ background:linear-gradient(135deg,#EAF9EF,#E8F5FF,#FFF5DC);
+}
+
+.cards {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:22px;
+}
+
+.card {
+ padding:28px;
+ border-radius:22px;
+ background:white;
+ box-shadow:0 7px 22px rgba(22,139,88,.09);
+ transition:.3s;
+ border-bottom:5px solid var(--green);
+}
+
+.card:hover {
+ transform:translateY(-8px);
+}
+
+.card:nth-child(2) {
+ border-color:var(--blue);
+}
+.card:nth-child(3) {
+ border-color:var(--orange);
+}
+.card:nth-child(4) {
+ border-color:var(--purple);
+}
+.card:nth-child(5) {
+ border-color:var(--pink);
+}
+.card:nth-child(6) {
+ border-color:var(--teal);
+}
+
+.card .icon {
+ font-size:43px;
+ margin-bottom:15px;
+}
+
+.card h3 {
+ color:#168B58;
+ margin-bottom:10px;
+ font-size:20px;
+}
+
+.card p {
+ color:#648D77;
+ font-size:15px;
+}
+
+.machinery {
+ background:white;
+}
+
+.machinery-content {
+ background:linear-gradient(120deg,#FFF0C2,#DFF8D9,#DCEEFF);
+ padding:35px;
+ border-radius:25px;
+}
+
+.machinery-content h3 {
+ color:#168B58;
+ font-size:26px;
+ margin-bottom:15px;
+}
+
+.machinery-content p {
+ color:#527C67;
+}
+
+.drone {
+ background:linear-gradient(130deg,#E9E1FF,#DCEEFF,#D8FFF4);
+}
+
+.drone-box {
+ background:white;
+ padding:35px;
+ border-radius:25px;
+ text-align:center;
+ max-width:850px;
+ margin:auto;
+}
+
+.drone-box .icon {
+ font-size:75px;
+}
+
+.drone-box h3 {
+ color:#9272D8;
+ font-size:27px;
+ margin:10px;
+}
+
+.drone-box p {
+ color:#648D77;
+}
+
+.education {
+ background:#FFF8E7;
+}
+
+.education-box {
+ max-width:800px;
+ margin:auto;
+ padding:30px;
+ background:linear-gradient(130deg,#DFF8D9,#FFF0C2,#DCEEFF);
+ border-radius:25px;
+}
+
+.education-box h3 {
+ color:#168B58;
+ margin-bottom:12px;
+}
+
+.experience {
+ background:#F1EAFE;
+}
+
+.experience-box {
+ max-width:800px;
+ margin:auto;
+ padding:30px;
+ background:white;
+ border-left:7px solid var(--purple);
+ border-radius:18px;
+}
+
+.experience-box h3 {
+ color:#9272D8;
+ margin-bottom:10px;
+}
+
+.vision {
+ background:linear-gradient(120deg,#168B58,#39C6B0,#3198DC);
+ color:white;
+ text-align:center;
+}
+
+.vision h2 {
+ font-size:35px;
+ margin-bottom:15px;
+}
+
+.vision p {
+ max-width:800px;
+ margin:auto;
+ font-size:17px;
+}
+
+.contact {
+ background:white;
+}
+
+.contact-box {
+ background:linear-gradient(130deg,#DFF8D9,#DCEEFF,#FCE5F0);
+ padding:35px;
+ border-radius:25px;
+ max-width:750px;
+ margin:auto;
+ text-align:center;
+}
+
+.contact-box h3 {
+ font-size:27px;
+ color:#168B58;
+ margin-bottom:12px;
+}
+
+.contact-box p {
+ color:#648D77;
+}
+
+footer {
+ background:linear-gradient(100deg,#168B58,#39C6B0,#3198DC);
+ padding:28px 15px;
+ text-align:center;
+ color:white;
+}
+
+footer p {
+ margin:5px;
+ font-size:14px;
+}
+
+footer strong {
+ color:#FFF0A8;
+}
+
+@media(max-width:800px) {
+ .hero-content,
+ .about-grid {
+  grid-template-columns:1fr;
+ }
+
+ .cards {
+  grid-template-columns:repeat(2,1fr);
+ }
+
+ .hero {
+  padding:60px 0;
+ }
+
+ .hero-card {
+  max-width:500px;
+  margin:auto;
+ }
+}
+
+@media(max-width:520px) {
+ .nav {
+  justify-content:center;
+ }
+
+ .nav-links {
+  justify-content:center;
+  gap:11px;
+ }
+
+ .nav-links a {
+  font-size:12px;
+ }
+
+ .cards {
+  grid-template-columns:1fr;
+ }
+
+ .section {
+  padding:55px 0;
+ }
+
+ .hero-card {
+  padding:25px;
+ }
+
+ .stats {
+  gap:10px;
+ }
+
+ .stat {
+  padding:18px 10px;
+ }
+
+ .about-box,
+ .machinery-content,
+ .drone-box,
+ .education-box,
+ .experience-box,
+ .contact-box {
+  padding:23px;
+ }
+
+ .hero p {
+  font-size:15px;
+ }
+
+ .logo {
+  font-size:20px;
+ }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="container nav">
+
+  <a href="#home" class="logo">
+   JDA BANTON KE
+  </a>
+
+  <nav class="nav-links">
+   <a href="#home">HOME</a>
+   <a href="#about">ABOUT</a>
+   <a href="#expertise">EXPERTISE</a>
+   <a href="#experience">EXPERIENCE</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+
+ </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+ <div class="container hero-content">
+
+  <div>
+   <span class="tag">
+    AGRICULTURE • ENGINEERING • INNOVATION
+   </span>
+
+   <h1>
+    JDA BANTON KE
+    <span>Agricultural Engineer</span>
+   </h1>
+
+   <p>
+    Innovative Agricultural Engineer with three years
+    of experience, passionate about modern farming,
+    agricultural machinery, drone technology and
+    transforming agriculture through innovation.
+   </p>
+
+   <a href="#about" class="btn">EXPLORE MY PROFILE</a>
+   <a href="#contact" class="btn btn-alt">GET IN TOUCH</a>
+  </div>
+
+  <div class="hero-card">
+   <div class="symbol">🚜</div>
+   <h2>FUTURE OF AGRICULTURE</h2>
+   <p>
+    Engineering ideas. Modern technology.
+    Sustainable agricultural development.
+   </p>
+   <div style="font-size:42px;margin-top:15px;">
+    🌱 🚁 🌾
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<section class="section about" id="about">
+ <div class="container">
+
+  <div class="section-title">
+   <h2>ABOUT ME</h2>
+   <p>
+    Discover my background, passion and professional journey.
+   </p>
+  </div>
+
+  <div class="about-grid">
+
+   <div class="about-box">
+    <h3>My Agricultural Journey</h3>
+
+    <p>
+     I am an innovative and passionate Agricultural
+     Engineer with three years of experience and a
+     strong interest in modern agricultural technology.
+    </p>
+
+    <br>
+
+    <p>
+     Agriculture has been part of my life from an
+     early age. Growing up around farms and seeing
+     large agricultural machinery inspired me to
+     develop an interest in agricultural engineering.
+    </p>
+
+    <br>
+
+    <p>
+     I believe that technology, engineering and
+     innovation can transform farming and create
+     better opportunities for agricultural development.
+    </p>
+   </div>
+
+   <div class="stats">
+
+    <div class="stat">
+     <h3>03+</h3>
+     <p>Years of Experience</p>
+    </div>
+
+    <div class="stat">
+     <h3>🌱</h3>
+     <p>Agricultural Passion</p>
+    </div>
+
+    <div class="stat">
+     <h3>🚜</h3>
+     <p>Machinery Interest</p>
+    </div>
+
+    <div class="stat">
+     <h3>🚁</h3>
+     <p>Drone Technology</p>
+    </div>
+
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<section class="section expertise" id="expertise">
+ <div class="container">
+
+  <div class="section-title">
+   <h2>AREAS OF INTEREST</h2>
+   <p>
+    Exploring the connection between agriculture,
+    engineering and modern technology.
+   </p>
+  </div>
+
+  <div class="cards">
+
+   <div class="card">
+    <div class="icon">🌱</div>
+    <h3>Agricultural Engineering</h3>
+    <p>
+     Passion for engineering solutions that improve
+     agricultural operations and productivity.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="icon">🚜</div>
+    <h3>Modern Machinery</h3>
+    <p>
+     Interest in modern farming equipment and
+     mechanized agricultural operations.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="icon">🚁</div>
+    <h3>Drone Technology</h3>
+    <p>
+     Exploring agricultural drones and their
+     applications in modern farming.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="icon">🛰️</div>
+    <h3>Precision Agriculture</h3>
+    <p>
+     Interest in using technology and data to
+     support informed agricultural decisions.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="icon">🌾</div>
+    <h3>Smart Farming</h3>
+    <p>
+     Exploring innovative approaches that connect
+     agriculture with digital technology.
+    </p>
+   </div>
+
+   <div class="card">
+    <div class="icon">💡</div>
+    <h3>Innovation</h3>
+    <p>
+     Developing ideas and exploring solutions
+     for the future of agriculture.
+    </p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<section class="section machinery">
+ <div class="container">
+
+  <div class="section-title">
+   <h2>AGRICULTURAL MACHINERY</h2>
+   <p>Engineering meets modern farming.</p>
+  </div>
+
+  <div class="machinery-content">
+   <h3>Modern Agricultural Operations 🚜</h3>
+
+   <p>
+    Agricultural machinery plays an important role
+    in modern farming. From land preparation to
+    harvesting, mechanization helps farmers improve
+    efficiency and agricultural productivity.
+   </p>
+
+   <br>
+
+   <p>
+    My interest in agricultural machinery developed
+    from observing large farming equipment while
+    growing up around agricultural environments.
+    I continue to develop my knowledge in this field.
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<section class="section drone">
+ <div class="container">
+
+  <div class="section-title">
+   <h2>DRONE TECHNOLOGY</h2>
+   <p>
+    Exploring the next generation of agricultural innovation.
+   </p>
+  </div>
+
+  <div class="drone-box">
+   <div class="icon">🚁</div>
+
+   <h3>The Future of Smart Agriculture</h3>
+
+   <p>
+    Agricultural drones are creating new possibilities
+    in crop monitoring, field mapping, agricultural
+    observation and precision farming.
+   </p>
+
+   <br>
+
+   <p>
+    I am currently exploring drone technology and
+    its potential applications in agricultural
+    engineering and modern farming.
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<section class="section education">
+ <div class="container">
+
+  <div class="section-title">
+   <h2>EDUCATION & DEVELOPMENT</h2>
+   <p>Learning today to engineer tomorrow.</p>
+  </div>
+
+  <div class="education-box">
+   <h3>Continuing My Education 🎓</h3>
+
+   <p>
+    I am currently continuing my education at a
+    university in Kenya while strengthening my
+    academic knowledge and professional skills.
+   </p>
+
+   <br>
+
+   <p>
+    My goal is to combine education, practical
+    experience and technological innovation
+    to contribute positively to the agricultural sector.
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<section class="section experience" id="experience">
+ <div class="container">
+
+  <div class="section-title">
+   <h2>PROFESSIONAL EXPERIENCE</h2>
+   <p>Building knowledge through practical experience.</p>
+  </div>
+
+  <div class="experience-box">
+   <h3>Three Years of Agricultural Experience</h3>
+
+   <p>
+    I have three years of experience in the
+    agricultural field. This experience has
+    contributed to my understanding of agriculture
+    and strengthened my interest in agricultural
+    engineering and modern farming solutions.
+   </p>
+
+   <br>
+
+   <p>
+    I continue to pursue knowledge and opportunities
+    that will help me grow professionally.
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<section class="section vision">
+ <div class="container">
+
+  <h2>MY VISION 🌍</h2>
+
+  <p>
+   To contribute to agricultural transformation
+   through engineering, innovation and modern
+   technology, while supporting a future where
+   agriculture becomes more efficient, productive
+   and sustainable.
+  </p>
+
+ </div>
+</section>
+
+<section class="section contact" id="contact">
+ <div class="container">
+
+  <div class="section-title">
+   <h2>LET'S CONNECT</h2>
+   <p>
+    Open to professional connections, agricultural
+    innovation and opportunities for growth.
+   </p>
+  </div>
+
+  <div class="contact-box">
+   <h3>JDA BANTON KE</h3>
+
+   <p>
+    Agricultural Engineer | Agricultural Technology |
+    Drone Technology
+   </p>
+
+   <br>
+
+   <p>
+    Interested in connecting with people who share
+    a passion for agriculture, engineering and innovation.
+   </p>
+
+   <br>
+
+   <p>
+    Contact details will be added here.
+   </p>
+
+  </div>
+
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <p><strong>JDA BANTON KE</strong></p>
+
+ <p>
+  Agricultural Engineer | Agricultural Technology |
+  Drone Technology
+ </p>
+
+ <p>
+  © 2026 JDA BANTON KE. All Rights Reserved.
+ </p>
+
+ <p>
+  Designed with innovation and creativity.
+ </p>
+</footer>
+
+</body>
+</html>
+
