@@ -479,6 +479,57 @@ result.textContent="Your score: "+score+" / 5. "+(score===5?"Excellent work!":sc
 });
 </script>
 
+
+<!-- JDA BANTON KE FULL WIDTH IMAGE DISPLAY -->
+<section class="jda-image-display">
+
+    <div class="jda-image-item">
+        <img src="1796828739505.jpg" alt="JDA BANTON KE">
+    </div>
+
+    <div class="jda-image-item">
+        <img src="1796828972869.jpg" alt="JDA BANTON KE">
+    </div>
+
+</section>
+
+<style>
+.jda-image-display {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: #eaffef;
+}
+
+.jda-image-item {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.jda-image-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 250px;
+    object-fit: contain;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Mobile display */
+@media screen and (max-width: 600px) {
+    .jda-image-item img {
+        width: 100%;
+        height: auto;
+        min-height: 200px;
+    }
+}
+</style>
+
+
 </body>
 </html>
 
