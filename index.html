@@ -1,3 +1,484 @@
 
 
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#168B58">
+
+<title>JDA BANTON KE | Agricultural Engineering & Smart Farming</title>
+<meta name="description" content="JDA BANTON KE explores agricultural engineering, agricultural extension, agricultural education, drone technology, farm machinery and smart farming in Kenya.">
+<meta name="keywords" content="JDA BANTON KE, agricultural engineering Kenya, agricultural extension, agricultural education, smart farming, drone technology, precision agriculture, farm machinery">
+<meta name="author" content="JDA BANTON KE">
+<meta name="robots" content="index,follow">
+
+<meta property="og:title" content="JDA BANTON KE | Agricultural Innovation">
+<meta property="og:description" content="Agricultural engineering, agricultural extension, modern machinery and smart farming.">
+<meta property="og:type" content="website">
+
+<style>
+:root{
+--green:#168B58;--lime:#A8D94E;--yellow:#FFD447;
+--orange:#FF914D;--blue:#3198DC;--purple:#9272D8;
+--pink:#F17CA8;--teal:#39C6B0;--cream:#FFF9E9;
+--white:#FFFFFF;--light:#E9F8EF;--sky:#E5F4FF;
+--gold:#E5AD25;--red:#F27667;--text:#276B4D;
+--muted:#648D77;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font-family:Arial,sans-serif;background:var(--cream);color:var(--text);line-height:1.7;overflow-x:hidden}
+a{text-decoration:none}
+.container{width:92%;max-width:1180px;margin:auto}
+header{background:linear-gradient(100deg,var(--green),var(--teal),var(--blue));position:sticky;top:0;z-index:1000;padding:14px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:900;color:white}
+.nav-links{display:flex;gap:12px;flex-wrap:wrap}
+.nav-links a{color:white;font-size:13px;font-weight:bold;padding:7px}
+.nav-links a:hover{color:var(--yellow)}
+.nav-links .special{background:var(--yellow);color:#80531A;border-radius:25px;padding:10px 15px}
+.hero{background:linear-gradient(125deg,#DFF8D9,#C9F1E6,#DCEEFF,#FFF0C2);padding:85px 0}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:var(--yellow);color:#825C14;padding:8px 17px;border-radius:30px;font-weight:bold;margin-bottom:20px}
+h1{font-size:clamp(36px,6vw,65px);line-height:1.15;color:var(--green);margin-bottom:20px}
+h1 span{display:block;color:var(--blue)}
+.hero p{font-size:17px;margin-bottom:25px}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--green),var(--teal));color:white;padding:13px 23px;border-radius:30px;font-weight:bold;margin:5px;border:0;cursor:pointer}
+.btn:hover{background:linear-gradient(90deg,var(--blue),var(--purple))}
+.btn-alt{background:linear-gradient(90deg,var(--orange),var(--yellow));color:#80531A}
+.hero-card{background:linear-gradient(145deg,var(--teal),var(--blue),var(--purple));padding:35px;border-radius:30px;color:white;text-align:center}
+.hero-card .symbol{font-size:100px}
+.hero-card p{color:white}
+.section{padding:70px 0}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:clamp(27px,4vw,40px);color:var(--green);margin-bottom:10px}
+.section-title p{max-width:700px;margin:auto;color:var(--muted)}
+.about{background:white}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about-box{background:linear-gradient(140deg,#DFF8D9,#D9F3FF,#FCE5F0);padding:32px;border-radius:25px}
+.about-box h3{color:var(--blue);font-size:25px;margin-bottom:15px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.stat{text-align:center;padding:24px;border-radius:20px}
+.stat:nth-child(1){background:#DFF8D9}
+.stat:nth-child(2){background:#FFF0C2}
+.stat:nth-child(3){background:#DCEEFF}
+.stat:nth-child(4){background:#FCE5F0}
+.stat h3{font-size:30px;color:var(--green)}
+.stat p{font-size:14px}
+.expertise{background:linear-gradient(135deg,#EAF9EF,#E8F5FF,#FFF5DC)}
+.cards,.extension-grid,.fieldwork-grid,.glossary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card,.extension-card,.field-card,.glossary-card{background:white;padding:25px;border-radius:20px;box-shadow:0 7px 20px rgba(22,139,88,.08);border-bottom:5px solid var(--green)}
+.card:nth-child(2),.extension-card:nth-child(2){border-color:var(--blue)}
+.card:nth-child(3),.extension-card:nth-child(3){border-color:var(--orange)}
+.card:nth-child(4),.extension-card:nth-child(4){border-color:var(--purple)}
+.card:nth-child(5),.extension-card:nth-child(5){border-color:var(--pink)}
+.card:nth-child(6),.extension-card:nth-child(6){border-color:var(--teal)}
+.card .icon{font-size:43px;margin-bottom:12px}
+.card h3,.extension-card h3,.field-card h3{color:var(--green);margin-bottom:10px}
+.card p,.extension-card p,.field-card p{color:var(--muted);font-size:15px}
+.machinery{background:white}
+.machinery-content{background:linear-gradient(120deg,#FFF0C2,#DFF8D9,#DCEEFF);padding:35px;border-radius:25px}
+.machinery-content h3{color:var(--green);font-size:26px;margin-bottom:15px}
+.drone{background:linear-gradient(130deg,#E9E1FF,#DCEEFF,#D8FFF4)}
+.drone-box{background:white;padding:35px;border-radius:25px;text-align:center;max-width:850px;margin:auto}
+.drone-box .icon{font-size:75px}
+.drone-box h3{color:var(--purple);font-size:27px;margin:10px}
+.education{background:#FFF8E7}
+.education-box{max-width:850px;margin:auto;padding:30px;background:linear-gradient(130deg,#DFF8D9,#FFF0C2,#DCEEFF);border-radius:25px}
+.experience{background:#F1EAFE}
+.experience-box{max-width:850px;margin:auto;padding:30px;background:white;border-left:7px solid var(--purple);border-radius:18px}
+.extension{background:white}
+.extension-intro{background:linear-gradient(120deg,#DFF8D9,#DCEEFF,#FFF0C2);padding:30px;border-radius:22px;margin-bottom:25px}
+.fieldwork{background:linear-gradient(135deg,#FFF4DB,#E5F6FF)}
+.field-card{border-color:var(--blue)}
+.vision{background:linear-gradient(120deg,var(--green),var(--teal),var(--blue));color:white;text-align:center}
+.vision h2{font-size:35px;margin-bottom:15px}
+.vision p{max-width:850px;margin:auto;font-size:17px}
+.table-wrapper{overflow-x:auto;background:white;border-radius:18px}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{padding:14px;text-align:left;border-bottom:1px solid #D5EBDD}
+th{background:var(--green);color:white}
+tr:nth-child(even){background:#EFF9F0}
+.tools{background:#F1EAFE}
+.tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.tool-panel{background:white;padding:25px;border-radius:20px;border-top:5px solid var(--purple)}
+.tool-panel h3{color:var(--green);margin-bottom:12px}
+.form-group{margin:14px 0}
+.form-group label{display:block;font-weight:bold;margin-bottom:6px}
+.form-group input,.form-group select{width:100%;padding:12px;border:1px solid #B7DCC5;border-radius:10px;background:#F5FFF7;color:var(--text)}
+.output{background:#E3F7E9;padding:15px;border-radius:12px;margin-top:15px;display:none}
+.quiz{background:#FFF5DF}
+.quiz-container{background:white;max-width:850px;margin:auto;padding:28px;border-radius:20px}
+.question{background:#F0FAF2;padding:18px;border-radius:13px;margin:15px 0}
+.question label{display:block;margin:8px 0;cursor:pointer}
+.quiz-result{padding:15px;background:#DFF8D9;border-radius:12px;margin-top:15px;display:none}
+.glossary{background:#E8F5FF}
+.glossary-card dt{font-weight:bold;color:var(--green);margin-bottom:5px}
+.contact{background:white}
+.contact-box{background:linear-gradient(130deg,#DFF8D9,#DCEEFF,#FCE5F0);padding:35px;border-radius:25px;max-width:750px;margin:auto;text-align:center}
+.contact-box h3{font-size:27px;color:var(--green)}
+footer{background:linear-gradient(100deg,var(--green),var(--teal),var(--blue));padding:30px 15px;text-align:center;color:white}
+footer p{margin:6px}
+footer strong{color:var(--yellow)}
+.backtop{position:fixed;bottom:18px;right:15px;background:var(--orange);color:white;padding:12px 17px;border-radius:50%;font-weight:bold;z-index:900}
+@media(max-width:850px){
+.hero-grid,.about-grid,.tools-grid{grid-template-columns:1fr}
+.cards,.extension-grid,.fieldwork-grid,.glossary-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:550px){
+.nav{justify-content:center}
+.nav-links{justify-content:center;gap:5px}
+.nav-links a{font-size:11px}
+.hero{padding:55px 0}
+.cards,.extension-grid,.fieldwork-grid,.glossary-grid{grid-template-columns:1fr}
+.section{padding:50px 0}
+.about-box,.machinery-content,.drone-box,.education-box,.experience-box,.contact-box{padding:22px}
+.hero-card{padding:25px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+<a href="#home" class="logo">JDA BANTON KE</a>
+<nav class="nav-links">
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#expertise">EXPERTISE</a>
+<a href="#extension">EXTENSION</a>
+<a href="#education">EDUCATION</a>
+<a href="#contact">CONTACT</a>
+<a class="special" href="about.html">ABOUT AGRICULTURE ↗</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div>
+<span class="tag">AGRICULTURE • ENGINEERING • INNOVATION</span>
+<h1>JDA BANTON KE <span>Agricultural Engineer</span></h1>
+<p>Exploring agricultural engineering, agricultural extension, modern farm machinery, drone technology, precision agriculture and sustainable farming solutions.</p>
+<a href="#about" class="btn">EXPLORE PROFILE</a>
+<a href="#contact" class="btn btn-alt">CONTACT ME</a>
+</div>
+<div class="hero-card">
+<div class="symbol">🚜</div>
+<h2>FUTURE OF AGRICULTURE</h2>
+<p>Engineering ideas. Modern technology. Sustainable agricultural development.</p>
+<div style="font-size:42px">🌱 🚁 🌾</div>
+</div>
+</div>
+</section>
+
+<section class="section about" id="about">
+<div class="container">
+<div class="section-title">
+<h2>ABOUT ME</h2>
+<p>Discover my background, passion and professional journey.</p>
+</div>
+<div class="about-grid">
+<div class="about-box">
+<h3>My Agricultural Journey</h3>
+<p>I am passionate about agricultural engineering and the role of technology in transforming modern farming.</p><br>
+<p>Growing up around farms and observing large agricultural machinery inspired my interest in agricultural technology and mechanized farming.</p><br>
+<p>I have three years of agricultural experience and continue developing my knowledge through education and practical learning.</p><br>
+<p>My interests include drones, precision agriculture, agricultural extension, machinery and smart farming.</p>
+</div>
+<div class="stats">
+<div class="stat"><h3>03+</h3><p>Years of Experience</p></div>
+<div class="stat"><h3>🌱</h3><p>Agricultural Passion</p></div>
+<div class="stat"><h3>🚜</h3><p>Machinery Interest</p></div>
+<div class="stat"><h3>🚁</h3><p>Drone Technology</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section expertise" id="expertise">
+<div class="container">
+<div class="section-title">
+<h2>AREAS OF EXPERTISE AND INTEREST</h2>
+<p>Exploring the connection between agriculture, engineering and technology.</p>
+</div>
+<div class="cards">
+<div class="card"><div class="icon">🌱</div><h3>Agricultural Engineering</h3><p>Engineering solutions that support farming operations, productivity and agricultural development.</p></div>
+<div class="card"><div class="icon">🚜</div><h3>Modern Machinery</h3><p>Interest in tractors, planters, harvesters and mechanized agricultural operations.</p></div>
+<div class="card"><div class="icon">🚁</div><h3>Drone Technology</h3><p>Exploring aerial observation, crop monitoring and agricultural drone applications.</p></div>
+<div class="card"><div class="icon">🛰️</div><h3>Precision Agriculture</h3><p>Using technology and data to improve farm management and agricultural decisions.</p></div>
+<div class="card"><div class="icon">🌾</div><h3>Smart Farming</h3><p>Connecting farming with sensors, digital systems and modern agricultural practices.</p></div>
+<div class="card"><div class="icon">💡</div><h3>Innovation</h3><p>Developing ideas and exploring practical solutions for the future of agriculture.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section machinery">
+<div class="container">
+<div class="section-title"><h2>AGRICULTURAL MACHINERY</h2><p>Engineering meets modern farming.</p></div>
+<div class="machinery-content">
+<h3>Modern Agricultural Operations 🚜</h3>
+<p>Agricultural machinery plays an important role in modern farming. Equipment used in land preparation, planting, irrigation and harvesting can improve operational efficiency.</p><br>
+<p>Examples include tractors, ploughs, harrows, seed drills, planters, sprayers, irrigation pumps and combine harvesters.</p><br>
+<p>Understanding equipment selection, maintenance, safety and proper operation is important for sustainable mechanization.</p>
+</div>
+</div>
+</section>
+
+<section class="section drone">
+<div class="container">
+<div class="section-title"><h2>DRONE TECHNOLOGY</h2><p>Exploring the next generation of agricultural innovation.</p></div>
+<div class="drone-box">
+<div class="icon">🚁</div>
+<h3>The Future of Smart Agriculture</h3>
+<p>Agricultural drones can support crop observation, field mapping, vegetation monitoring and precision farming.</p><br>
+<p>Remote sensing and aerial imagery can help farmers identify areas requiring further inspection and make informed management decisions.</p><br>
+<p>Responsible drone operation requires appropriate training, safety procedures and compliance with applicable aviation regulations.</p>
+</div>
+</div>
+</section>
+
+<section class="section extension" id="extension">
+<div class="container">
+<div class="section-title">
+<h2>AGRICULTURAL EXTENSION & EDUCATION</h2>
+<p>Knowledge sharing, farmer empowerment and agricultural development.</p>
+</div>
+<div class="extension-intro">
+<h3>Understanding Agricultural Extension</h3>
+<p>Agricultural extension is an educational process that connects research, agricultural knowledge and farming communities. It helps farmers access useful information, improve their practices and make informed decisions.</p><br>
+<p>Extension services may involve farm demonstrations, training, field visits, farmer groups, agricultural communication and technology transfer.</p>
+</div>
+<div class="extension-grid">
+<div class="extension-card"><h3>👨‍🌾 Farmer Education</h3><p>Supporting farmers through training, demonstrations and accessible agricultural information.</p></div>
+<div class="extension-card"><h3>🌱 Crop Production</h3><p>Learning about land preparation, seed selection, planting, crop management and harvesting.</p></div>
+<div class="extension-card"><h3>🐄 Livestock Education</h3><p>Exploring animal nutrition, housing, welfare, disease prevention and livestock management.</p></div>
+<div class="extension-card"><h3>📚 Knowledge Transfer</h3><p>Connecting agricultural research institutions with farmers and local communities.</p></div>
+<div class="extension-card"><h3>🌍 Sustainable Farming</h3><p>Promoting soil conservation, water management and responsible agricultural practices.</p></div>
+<div class="extension-card"><h3>📱 Digital Agriculture</h3><p>Exploring mobile applications, digital information systems and online farmer education.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section fieldwork">
+<div class="container">
+<div class="section-title">
+<h2>AGRICULTURAL FIELDWORK</h2>
+<p>Practical learning and agricultural community engagement.</p>
+</div>
+<div class="fieldwork-grid">
+<div class="field-card"><h3>🌽 Crop Demonstrations</h3><p>Demonstrating planting methods, crop spacing, soil preparation and field management.</p></div>
+<div class="field-card"><h3>💧 Irrigation</h3><p>Understanding water conservation, irrigation scheduling and efficient water distribution.</p></div>
+<div class="field-card"><h3>🌿 Soil Management</h3><p>Learning soil fertility, organic matter, erosion control and soil conservation.</p></div>
+<div class="field-card"><h3>🐄 Livestock</h3><p>Exploring livestock management, feeding, housing and animal welfare.</p></div>
+<div class="field-card"><h3>📊 Farm Records</h3><p>Understanding farm budgets, production records, costs and agricultural planning.</p></div>
+<div class="field-card"><h3>🤝 Farmer Groups</h3><p>Exploring cooperation, community participation and agricultural knowledge sharing.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section education" id="education">
+<div class="container">
+<div class="section-title"><h2>EDUCATION & DEVELOPMENT</h2><p>Learning today to contribute tomorrow.</p></div>
+<div class="education-box">
+<h3>🎓 Continuing University Education</h3>
+<p>I am continuing my university education in Kenya while strengthening my academic knowledge and professional development.</p><br>
+<p>My learning interests include agricultural technology, engineering, machinery, digital innovation and sustainable development.</p><br>
+<p>Education and continuous learning provide a foundation for understanding challenges and exploring practical agricultural solutions.</p>
+</div>
+</div>
+</section>
+
+<section class="section experience" id="experience">
+<div class="container">
+<div class="section-title"><h2>PROFESSIONAL EXPERIENCE</h2><p>Building knowledge through experience and continuous learning.</p></div>
+<div class="experience-box">
+<h3>Three Years of Agricultural Experience</h3>
+<p>My agricultural experience has strengthened my interest in farming systems, agricultural machinery and modern agricultural development.</p><br>
+<p>I continue to explore new ideas, acquire knowledge and develop my understanding of agricultural engineering and technology.</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<div class="section-title"><h2>AGRICULTURAL EXTENSION MODELS</h2><p>Common approaches used to share agricultural knowledge.</p></div>
+<div class="table-wrapper">
+<table>
+<thead><tr><th>Extension approach</th><th>Purpose</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>Individual approach</td><td>Personalized farmer guidance</td><td>Farm visits</td></tr>
+<tr><td>Group approach</td><td>Shared learning</td><td>Farmer training</td></tr>
+<tr><td>Mass approach</td><td>Reach large audiences</td><td>Radio and television</td></tr>
+<tr><td>Digital extension</td><td>Share information online</td><td>Mobile applications</td></tr>
+<tr><td>Demonstration</td><td>Practical learning</td><td>Demonstration plots</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="section tools">
+<div class="container">
+<div class="section-title"><h2>AGRICULTURAL LEARNING TOOLS</h2><p>Simple interactive tools for agricultural planning and learning.</p></div>
+<div class="tools-grid">
+<div class="tool-panel">
+<h3>🌱 Seed Rate Calculator</h3>
+<p>Estimate the seed quantity needed for a farm.</p>
+<div class="form-group"><label>Farm area (hectares)</label><input id="area" type="number" min="0" step="any" placeholder="Enter farm area"></div>
+<div class="form-group"><label>Seed rate (kg per hectare)</label><input id="rate" type="number" min="0" step="any" placeholder="Enter seed rate"></div>
+<button class="btn" onclick="calculateSeed()">CALCULATE</button>
+<div class="output" id="seedOutput" aria-live="polite"></div>
+</div>
+<div class="tool-panel">
+<h3>💧 Irrigation Water Calculator</h3>
+<p>Estimate water volume based on area and application depth.</p>
+<div class="form-group"><label>Area (square metres)</label><input id="waterArea" type="number" min="0" placeholder="Enter area"></div>
+<div class="form-group"><label>Water depth (millimetres)</label><input id="depth" type="number" min="0" placeholder="Enter depth"></div>
+<button class="btn" onclick="calculateWater()">CALCULATE</button>
+<div class="output" id="waterOutput" aria-live="polite"></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section quiz">
+<div class="container">
+<div class="section-title"><h2>AGRICULTURAL KNOWLEDGE QUIZ</h2><p>Test your understanding of basic agricultural concepts.</p></div>
+<div class="quiz-container">
+<form id="quizForm">
+<div class="question">
+<h3>1. What is agricultural extension?</h3>
+<label><input type="radio" name="q1" value="a"> A method of building roads</label>
+<label><input type="radio" name="q1" value="b"> An educational process supporting farmers</label>
+<label><input type="radio" name="q1" value="c"> A type of tractor</label>
+</div>
+<div class="question">
+<h3>2. Which machine is commonly used for harvesting grain?</h3>
+<label><input type="radio" name="q2" value="a"> Combine harvester</label>
+<label><input type="radio" name="q2" value="b"> Water pump</label>
+<label><input type="radio" name="q2" value="c"> Sprinkler</label>
+</div>
+<div class="question">
+<h3>3. What can agricultural drones help with?</h3>
+<label><input type="radio" name="q3" value="a"> Crop monitoring</label>
+<label><input type="radio" name="q3" value="b"> Building houses</label>
+<label><input type="radio" name="q3" value="c"> Making furniture</label>
+</div>
+<div class="question">
+<h3>4. Which practice helps conserve soil?</h3>
+<label><input type="radio" name="q4" value="a"> Removing all vegetation</label>
+<label><input type="radio" name="q4" value="b"> Soil erosion control</label>
+<label><input type="radio" name="q4" value="c"> Uncontrolled burning</label>
+</div>
+<div class="question">
+<h3>5. What is precision agriculture?</h3>
+<label><input type="radio" name="q5" value="a"> Using data and technology to manage farming</label>
+<label><input type="radio" name="q5" value="b"> Farming without planning</label>
+<label><input type="radio" name="q5" value="c"> Only manual harvesting</label>
+</div>
+<button type="submit" class="btn">SUBMIT ANSWERS</button>
+</form>
+<div class="quiz-result" id="quizResult" aria-live="polite"></div>
+</div>
+</div>
+</section>
+
+<section class="section glossary">
+<div class="container">
+<div class="section-title"><h2>AGRICULTURAL GLOSSARY</h2><p>Important terms for agricultural learning.</p></div>
+<div class="glossary-grid">
+<div class="glossary-card"><dl><dt>Agronomy</dt><dd>The science of crop production and soil management.</dd></dl></div>
+<div class="glossary-card"><dl><dt>Mechanization</dt><dd>Using machines and equipment in agricultural activities.</dd></dl></div>
+<div class="glossary-card"><dl><dt>Extension</dt><dd>Sharing agricultural knowledge and education with farmers.</dd></dl></div>
+<div class="glossary-card"><dl><dt>Precision farming</dt><dd>Using technology and information to manage farm activities.</dd></dl></div>
+<div class="glossary-card"><dl><dt>Irrigation</dt><dd>Artificial application of water to crops.</dd></dl></div>
+<div class="glossary-card"><dl><dt>Sustainability</dt><dd>Using resources responsibly for long-term agricultural development.</dd></dl></div>
+<div class="glossary-card"><dl><dt>Crop rotation</dt><dd>Growing different crops in sequence on the same land.</dd></dl></div>
+<div class="glossary-card"><dl><dt>Soil fertility</dt><dd>The ability of soil to support healthy plant growth.</dd></dl></div>
+<div class="glossary-card"><dl><dt>Smart farming</dt><dd>Using digital technology to improve farm management.</dd></dl></div>
+</div>
+</div>
+</section>
+
+<section class="section vision">
+<div class="container">
+<h2>MY VISION 🌍</h2>
+<p>To contribute to agricultural transformation through engineering, innovation, education and modern technology while supporting efficient, productive and sustainable farming.</p>
+</div>
+</section>
+
+<section class="section contact" id="contact">
+<div class="container">
+<div class="section-title"><h2>LET'S CONNECT</h2><p>Professional connections, agricultural innovation and opportunities for growth.</p></div>
+<div class="contact-box">
+<h3>JDA BANTON KE</h3>
+<p>Agricultural Engineering | Agricultural Technology | Drone Technology</p>
+<p>Interested in agriculture, engineering and innovation?</p>
+<a href="https://wa.me/254720154456" class="btn" target="_blank" rel="noopener">CONTACT VIA WHATSAPP</a>
+<a href="about.html" class="btn btn-alt">ABOUT AGRICULTURE</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<a href="#home" class="backtop" aria-label="Back to top">↑</a>
+
+<footer>
+<p><strong>JDA BANTON KE</strong></p>
+<p>Agricultural Engineering | Agricultural Technology | Drone Technology</p>
+<p>© <span id="year">2026</span> JDA BANTON KE. All Rights Reserved.</p>
+<p>Website designed and developed by <strong>FARTHER BRO SOFTWARE DEVELOPER</strong>.</p>
+<p>Small Beginnings Lead to Great Achievements.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+
+function calculateSeed(){
+const area=Number(document.getElementById("area").value);
+const rate=Number(document.getElementById("rate").value);
+const out=document.getElementById("seedOutput");
+out.style.display="block";
+if(!Number.isFinite(area)||!Number.isFinite(rate)||area<=0||rate<=0){
+out.textContent="Please enter positive numbers in both fields.";
+return;
+}
+out.textContent="Estimated seed requirement: "+(area*rate).toFixed(2)+" kg.";
+}
+
+function calculateWater(){
+const area=Number(document.getElementById("waterArea").value);
+const depth=Number(document.getElementById("depth").value);
+const out=document.getElementById("waterOutput");
+out.style.display="block";
+if(!Number.isFinite(area)||!Number.isFinite(depth)||area<=0||depth<=0){
+out.textContent="Please enter positive numbers in both fields.";
+return;
+}
+out.textContent="Estimated water volume: "+(area*depth/1000).toFixed(3)+" cubic metres ("+(area*depth).toFixed(0)+" litres).";
+}
+
+document.getElementById("quizForm").addEventListener("submit",function(e){
+e.preventDefault();
+const answers={q1:"b",q2:"a",q3:"a",q4:"b",q5:"a"};
+let score=0;
+for(const q in answers){
+const selected=this.querySelector('input[name="'+q+'"]:checked');
+if(selected&&selected.value===answers[q])score++;
+}
+const result=document.getElementById("quizResult");
+result.style.display="block";
+result.textContent="Your score: "+score+" / 5. "+(score===5?"Excellent work!":score>=3?"Good effort! Keep learning.":"Keep studying and try again!");
+});
+</script>
+
+</body>
+</html>
+
